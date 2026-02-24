@@ -1,0 +1,11 @@
+"Id";"Designator";"Footprint";"Quantity";"Designation";"Supplier and ref";
+1;"CR1";"SMCJSeries_LTF";1;"SMCJ24A";;;
+2;"J1";"Molex_KK-254_AE-6410-04A_1x04_P2.54mm_Vertical";1;"UT";;;
+3;"C6";"C_0603_1608Metric_Pad1.08x0.95mm_HandSolder";1;"1uF";;;
+4;"R5";"R_0603_1608Metric_Pad0.98x0.95mm_HandSolder";1;"120";;;
+5;"U1";"SO08";1;"MAX3485EESA+";;;
+6;"R2,R1";"R_0603_1608Metric_Pad0.98x0.95mm_HandSolder";2;"1K";;;
+7;"R6,R7";"R_0603_1608Metric_Pad0.98x0.95mm_HandSolder";2;"0ohm";;;
+8;"C7";"C_0603_1608Metric_Pad1.08x0.95mm_HandSolder";1;"10uF";;;
+9;"U2";"SOT-223-3_TabPin2";1;"MIC5239-3.3YS-TR";;;
+10;"U3";"RJ45_Pulse_JK0654219NL_Horizontal";1;"USR-K3";;;
